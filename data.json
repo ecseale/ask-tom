@@ -1,339 +1,384 @@
 {
- "updated": "2026-12-30T19:48:01.157606+00:00",
- "errors": {
-  "tides": "HTTPError: 504 Server Error: Gateway Timeout for url: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9411340&time_zone=lst_ldt&units=english&format=json&product=predictions&datum=MLLW&interval=hilo&begin_date=20261230&range=48"
- },
+ "updated": "2026-12-31T00:47:06.159694+00:00",
+ "errors": {},
  "buoy": {
   "station": "46054",
   "wave": {
-   "height_ft": 15.4,
-   "period_s": 14.0,
-   "dir_deg": 282.0,
-   "time": "2026-12-30T19:20:00+00:00"
+   "height_ft": 13.8,
+   "period_s": 15.0,
+   "dir_deg": 277.0,
+   "time": "2026-12-31T00:20:00+00:00"
   },
   "swell": {
-   "height_ft": 12.1,
-   "period_s": 13.8,
-   "dir": "WNW",
-   "time": "2026-12-30T19:10:00+00:00"
+   "height_ft": 12.5,
+   "period_s": 16.0,
+   "dir": "W",
+   "time": "2026-12-30T23:40:00+00:00"
   },
   "wind_waves": {
-   "height_ft": 9.5,
-   "period_s": 9.1,
-   "dir": "W"
+   "height_ft": 8.9,
+   "period_s": 7.1,
+   "dir": "SW"
   },
   "wind": {
-   "speed_kt": 21.4,
-   "gust_kt": 27.2,
-   "dir_deg": 190.0,
-   "time": "2026-12-30T19:20:00+00:00"
+   "speed_kt": 23.3,
+   "gust_kt": 31.1,
+   "dir_deg": 200.0,
+   "time": "2026-12-31T00:20:00+00:00"
   },
-  "water_temp_f": 66.2,
-  "water_temp_time": "2026-12-30T19:10:00+00:00"
+  "water_temp_f": 66.4,
+  "water_temp_time": "2026-12-31T00:20:00+00:00"
  },
- "tides": null,
+ "tides": {
+  "events": [
+   {
+    "time": "2026-12-30T03:04:00-08:00",
+    "ft": 4.8,
+    "type": "H"
+   },
+   {
+    "time": "2026-12-30T09:38:00-08:00",
+    "ft": 1.7,
+    "type": "L"
+   },
+   {
+    "time": "2026-12-30T14:54:00-08:00",
+    "ft": 3.3,
+    "type": "H"
+   },
+   {
+    "time": "2026-12-30T20:51:00-08:00",
+    "ft": 1.1,
+    "type": "L"
+   },
+   {
+    "time": "2026-12-31T03:55:00-08:00",
+    "ft": 5.0,
+    "type": "H"
+   },
+   {
+    "time": "2026-12-31T11:05:00-08:00",
+    "ft": 1.1,
+    "type": "L"
+   },
+   {
+    "time": "2026-12-31T16:43:00-08:00",
+    "ft": 2.9,
+    "type": "H"
+   },
+   {
+    "time": "2026-12-31T21:38:00-08:00",
+    "ft": 1.8,
+    "type": "L"
+   }
+  ],
+  "now": {
+   "time": "2026-12-30T16:36:00-08:00",
+   "ft": 4.3
+  }
+ },
  "wind_harbor": {
-  "speed_kt": 12.05,
-  "gust_kt": 15.94,
-  "dir_deg": 197.0,
-  "time": "2026-12-30T11:36:00-08:00"
+  "speed_kt": 13.22,
+  "gust_kt": 17.69,
+  "dir_deg": 191.0,
+  "time": "2026-12-30T16:36:00-08:00"
  },
  "wind_airport": {
-  "speed_kt": null,
+  "speed_kt": 14.0,
   "gust_kt": null,
-  "dir_deg": null,
-  "time": "2026-12-30T19:25:00+00:00"
+  "dir_deg": 200,
+  "time": "2026-12-30T23:40:00+00:00"
  },
  "forecast": {
   "source": "Open-Meteo",
   "hours": [
    {
-    "time": "2026-12-30T11:00:00-08:00",
-    "wave_ft": 9.646,
-    "wave_period_s": 9.85,
-    "wave_dir": 259,
-    "swell_ft": 7.808,
-    "swell_period_s": 8.9,
-    "swell_dir": 273,
-    "wind_kt": 14.4,
-    "gust_kt": 22.4,
-    "wind_dir": 189
-   },
-   {
-    "time": "2026-12-30T12:00:00-08:00",
-    "wave_ft": 9.777,
-    "wave_period_s": 9.8,
-    "wave_dir": 257,
-    "swell_ft": 7.743,
-    "swell_period_s": 9.0,
-    "swell_dir": 274,
-    "wind_kt": 14.4,
-    "gust_kt": 22.5,
-    "wind_dir": 193
-   },
-   {
-    "time": "2026-12-30T13:00:00-08:00",
-    "wave_ft": 9.843,
-    "wave_period_s": 9.75,
-    "wave_dir": 256,
-    "swell_ft": 7.743,
-    "swell_period_s": 9.05,
-    "swell_dir": 274,
-    "wind_kt": 14.1,
-    "gust_kt": 21.8,
-    "wind_dir": 196
-   },
-   {
-    "time": "2026-12-30T14:00:00-08:00",
-    "wave_ft": 9.908,
-    "wave_period_s": 9.75,
-    "wave_dir": 256,
-    "swell_ft": 7.808,
-    "swell_period_s": 9.1,
-    "swell_dir": 273,
-    "wind_kt": 13.4,
-    "gust_kt": 20.6,
-    "wind_dir": 194
-   },
-   {
-    "time": "2026-12-30T15:00:00-08:00",
-    "wave_ft": 9.974,
-    "wave_period_s": 9.75,
-    "wave_dir": 256,
-    "swell_ft": 7.874,
-    "swell_period_s": 9.1,
-    "swell_dir": 273,
-    "wind_kt": 13.2,
-    "gust_kt": 21.2,
-    "wind_dir": 188
-   },
-   {
     "time": "2026-12-30T16:00:00-08:00",
-    "wave_ft": 10.039,
-    "wave_period_s": 9.75,
-    "wave_dir": 256,
-    "swell_ft": 7.94,
-    "swell_period_s": 9.1,
-    "swell_dir": 272,
-    "wind_kt": 14.2,
-    "gust_kt": 22.7,
-    "wind_dir": 193
+    "wave_ft": 10.105,
+    "wave_period_s": 9.6,
+    "wave_dir": 253,
+    "swell_ft": 8.333,
+    "swell_period_s": 9.65,
+    "swell_dir": 271,
+    "wind_kt": 13.2,
+    "gust_kt": 22.2,
+    "wind_dir": 199
    },
    {
     "time": "2026-12-30T17:00:00-08:00",
-    "wave_ft": 9.974,
-    "wave_period_s": 9.8,
-    "wave_dir": 257,
-    "swell_ft": 8.136,
-    "swell_period_s": 9.05,
-    "swell_dir": 271,
-    "wind_kt": 14.6,
-    "gust_kt": 23.5,
-    "wind_dir": 191
+    "wave_ft": 9.908,
+    "wave_period_s": 9.7,
+    "wave_dir": 255,
+    "swell_ft": 8.596,
+    "swell_period_s": 9.5,
+    "swell_dir": 269,
+    "wind_kt": 13.4,
+    "gust_kt": 22.4,
+    "wind_dir": 199
    },
    {
     "time": "2026-12-30T18:00:00-08:00",
-    "wave_ft": 9.908,
-    "wave_period_s": 9.9,
-    "wave_dir": 259,
-    "swell_ft": 8.333,
-    "swell_period_s": 8.95,
-    "swell_dir": 271,
-    "wind_kt": 16.2,
-    "gust_kt": 26.4,
-    "wind_dir": 196
+    "wave_ft": 9.777,
+    "wave_period_s": 9.85,
+    "wave_dir": 257,
+    "swell_ft": 8.793,
+    "swell_period_s": 9.25,
+    "swell_dir": 267,
+    "wind_kt": 12.5,
+    "gust_kt": 21.2,
+    "wind_dir": 203
    },
    {
     "time": "2026-12-30T19:00:00-08:00",
-    "wave_ft": 9.843,
-    "wave_period_s": 10.0,
-    "wave_dir": 260,
-    "swell_ft": 8.53,
-    "swell_period_s": 8.9,
-    "swell_dir": 270,
-    "wind_kt": 17.0,
-    "gust_kt": 27.4,
-    "wind_dir": 197
+    "wave_ft": 9.58,
+    "wave_period_s": 10.05,
+    "wave_dir": 259,
+    "swell_ft": 9.055,
+    "swell_period_s": 9.05,
+    "swell_dir": 265,
+    "wind_kt": 12.9,
+    "gust_kt": 22.4,
+    "wind_dir": 210
    },
    {
     "time": "2026-12-30T20:00:00-08:00",
-    "wave_ft": 9.711,
-    "wave_period_s": 10.2,
-    "wave_dir": 262,
-    "swell_ft": 8.465,
-    "swell_period_s": 8.9,
-    "swell_dir": 270,
-    "wind_kt": 18.3,
-    "gust_kt": 31.1,
-    "wind_dir": 198
+    "wave_ft": 9.449,
+    "wave_period_s": 10.25,
+    "wave_dir": 261,
+    "swell_ft": 8.793,
+    "swell_period_s": 9.0,
+    "swell_dir": 266,
+    "wind_kt": 12.0,
+    "gust_kt": 21.2,
+    "wind_dir": 206
    },
    {
     "time": "2026-12-30T21:00:00-08:00",
-    "wave_ft": 9.514,
-    "wave_period_s": 10.4,
+    "wave_ft": 9.252,
+    "wave_period_s": 10.5,
     "wave_dir": 263,
-    "swell_ft": 8.333,
-    "swell_period_s": 8.95,
-    "swell_dir": 271,
-    "wind_kt": 11.3,
-    "gust_kt": 21.0,
-    "wind_dir": 254
+    "swell_ft": 8.596,
+    "swell_period_s": 9.0,
+    "swell_dir": 268,
+    "wind_kt": 12.5,
+    "gust_kt": 21.6,
+    "wind_dir": 213
    },
    {
     "time": "2026-12-30T22:00:00-08:00",
-    "wave_ft": 9.383,
-    "wave_period_s": 10.6,
+    "wave_ft": 9.121,
+    "wave_period_s": 10.7,
     "wave_dir": 265,
-    "swell_ft": 8.268,
-    "swell_period_s": 9.0,
-    "swell_dir": 271,
-    "wind_kt": 9.0,
-    "gust_kt": 18.7,
-    "wind_dir": 262
+    "swell_ft": 8.333,
+    "swell_period_s": 9.05,
+    "swell_dir": 269,
+    "wind_kt": 13.1,
+    "gust_kt": 20.6,
+    "wind_dir": 213
    },
    {
     "time": "2026-12-30T23:00:00-08:00",
-    "wave_ft": 9.318,
-    "wave_period_s": 10.8,
+    "wave_ft": 9.121,
+    "wave_period_s": 10.85,
     "wave_dir": 266,
     "swell_ft": 8.399,
-    "swell_period_s": 9.1,
-    "swell_dir": 271,
-    "wind_kt": 5.6,
-    "gust_kt": 14.4,
-    "wind_dir": 300
+    "swell_period_s": 9.2,
+    "swell_dir": 270,
+    "wind_kt": 7.5,
+    "gust_kt": 13.0,
+    "wind_dir": 201
    },
    {
     "time": "2026-12-31T00:00:00-08:00",
-    "wave_ft": 9.318,
-    "wave_period_s": 10.95,
+    "wave_ft": 9.055,
+    "wave_period_s": 11.0,
     "wave_dir": 267,
-    "swell_ft": 8.596,
-    "swell_period_s": 9.25,
+    "swell_ft": 8.399,
+    "swell_period_s": 9.35,
     "swell_dir": 271,
-    "wind_kt": 4.4,
-    "gust_kt": 9.9,
-    "wind_dir": 325
+    "wind_kt": 8.3,
+    "gust_kt": 15.2,
+    "wind_dir": 224
    },
    {
     "time": "2026-12-31T01:00:00-08:00",
-    "wave_ft": 9.252,
+    "wave_ft": 9.055,
     "wave_period_s": 11.15,
     "wave_dir": 268,
-    "swell_ft": 8.727,
-    "swell_period_s": 9.4,
-    "swell_dir": 271,
-    "wind_kt": 3.7,
-    "gust_kt": 8.6,
-    "wind_dir": 349
+    "swell_ft": 8.465,
+    "swell_period_s": 9.55,
+    "swell_dir": 272,
+    "wind_kt": 6.8,
+    "gust_kt": 14.6,
+    "wind_dir": 238
    },
    {
     "time": "2026-12-31T02:00:00-08:00",
-    "wave_ft": 9.252,
-    "wave_period_s": 11.35,
+    "wave_ft": 9.055,
+    "wave_period_s": 11.3,
     "wave_dir": 269,
-    "swell_ft": 8.858,
-    "swell_period_s": 9.55,
-    "swell_dir": 271,
-    "wind_kt": 3.7,
-    "gust_kt": 7.4,
-    "wind_dir": 346
+    "swell_ft": 8.53,
+    "swell_period_s": 9.75,
+    "swell_dir": 272,
+    "wind_kt": 5.4,
+    "gust_kt": 12.6,
+    "wind_dir": 244
    },
    {
     "time": "2026-12-31T03:00:00-08:00",
-    "wave_ft": 9.186,
-    "wave_period_s": 11.5,
-    "wave_dir": 270,
-    "swell_ft": 8.924,
-    "swell_period_s": 9.7,
-    "swell_dir": 271,
-    "wind_kt": 3.7,
-    "gust_kt": 8.6,
-    "wind_dir": 247
+    "wave_ft": 9.055,
+    "wave_period_s": 11.45,
+    "wave_dir": 269,
+    "swell_ft": 8.661,
+    "swell_period_s": 9.9,
+    "swell_dir": 273,
+    "wind_kt": 7.2,
+    "gust_kt": 15.0,
+    "wind_dir": 242
    },
    {
     "time": "2026-12-31T04:00:00-08:00",
-    "wave_ft": 9.186,
-    "wave_period_s": 11.65,
-    "wave_dir": 271,
-    "swell_ft": 9.055,
-    "swell_period_s": 9.85,
-    "swell_dir": 271,
-    "wind_kt": 5.7,
-    "gust_kt": 11.5,
-    "wind_dir": 228
+    "wave_ft": 9.055,
+    "wave_period_s": 11.6,
+    "wave_dir": 270,
+    "swell_ft": 8.727,
+    "swell_period_s": 10.05,
+    "swell_dir": 273,
+    "wind_kt": 5.5,
+    "gust_kt": 11.9,
+    "wind_dir": 250
    },
    {
     "time": "2026-12-31T05:00:00-08:00",
-    "wave_ft": 9.186,
-    "wave_period_s": 11.8,
-    "wave_dir": 271,
-    "swell_ft": 9.055,
-    "swell_period_s": 9.95,
-    "swell_dir": 272,
-    "wind_kt": 7.5,
-    "gust_kt": 13.8,
-    "wind_dir": 222
+    "wave_ft": 9.055,
+    "wave_period_s": 11.7,
+    "wave_dir": 270,
+    "swell_ft": 8.793,
+    "swell_period_s": 10.1,
+    "swell_dir": 273,
+    "wind_kt": 6.2,
+    "gust_kt": 12.1,
+    "wind_dir": 224
    },
    {
     "time": "2026-12-31T06:00:00-08:00",
-    "wave_ft": 9.121,
-    "wave_period_s": 11.9,
-    "wave_dir": 272,
-    "swell_ft": 9.055,
-    "swell_period_s": 10.05,
+    "wave_ft": 9.055,
+    "wave_period_s": 11.75,
+    "wave_dir": 271,
+    "swell_ft": 8.858,
+    "swell_period_s": 10.1,
     "swell_dir": 272,
-    "wind_kt": 6.3,
-    "gust_kt": 12.4,
-    "wind_dir": 245
+    "wind_kt": 6.2,
+    "gust_kt": 11.9,
+    "wind_dir": 228
    },
    {
     "time": "2026-12-31T07:00:00-08:00",
-    "wave_ft": 9.121,
-    "wave_period_s": 12.0,
-    "wave_dir": 272,
-    "swell_ft": 9.055,
-    "swell_period_s": 10.15,
-    "swell_dir": 273,
-    "wind_kt": 6.3,
-    "gust_kt": 11.5,
-    "wind_dir": 188
+    "wave_ft": 9.055,
+    "wave_period_s": 11.85,
+    "wave_dir": 271,
+    "swell_ft": 8.924,
+    "swell_period_s": 10.1,
+    "swell_dir": 272,
+    "wind_kt": 6.5,
+    "gust_kt": 13.0,
+    "wind_dir": 235
    },
    {
     "time": "2026-12-31T08:00:00-08:00",
-    "wave_ft": 9.121,
-    "wave_period_s": 12.1,
-    "wave_dir": 272,
-    "swell_ft": 9.055,
-    "swell_period_s": 10.2,
-    "swell_dir": 273,
-    "wind_kt": 10.0,
-    "gust_kt": 16.5,
-    "wind_dir": 210
+    "wave_ft": 9.055,
+    "wave_period_s": 11.95,
+    "wave_dir": 271,
+    "swell_ft": 8.99,
+    "swell_period_s": 10.1,
+    "swell_dir": 272,
+    "wind_kt": 7.0,
+    "gust_kt": 13.8,
+    "wind_dir": 233
    },
    {
     "time": "2026-12-31T09:00:00-08:00",
     "wave_ft": 9.055,
-    "wave_period_s": 12.25,
-    "wave_dir": 273,
-    "swell_ft": 9.055,
-    "swell_period_s": 10.3,
-    "swell_dir": 273,
-    "wind_kt": 4.7,
-    "gust_kt": 11.1,
-    "wind_dir": 226
+    "wave_period_s": 12.0,
+    "wave_dir": 272,
+    "swell_ft": 8.99,
+    "swell_period_s": 10.1,
+    "swell_dir": 272,
+    "wind_kt": 12.3,
+    "gust_kt": 18.5,
+    "wind_dir": 214
    },
    {
     "time": "2026-12-31T10:00:00-08:00",
+    "wave_ft": 9.055,
+    "wave_period_s": 12.1,
+    "wave_dir": 272,
+    "swell_ft": 9.055,
+    "swell_period_s": 10.15,
+    "swell_dir": 272,
+    "wind_kt": 11.3,
+    "gust_kt": 17.7,
+    "wind_dir": 215
+   },
+   {
+    "time": "2026-12-31T11:00:00-08:00",
+    "wave_ft": 9.055,
+    "wave_period_s": 12.25,
+    "wave_dir": 272,
+    "swell_ft": 9.055,
+    "swell_period_s": 10.25,
+    "swell_dir": 272,
+    "wind_kt": 10.8,
+    "gust_kt": 17.3,
+    "wind_dir": 200
+   },
+   {
+    "time": "2026-12-31T12:00:00-08:00",
     "wave_ft": 9.055,
     "wave_period_s": 12.35,
     "wave_dir": 273,
     "swell_ft": 9.055,
     "swell_period_s": 10.35,
     "swell_dir": 273,
-    "wind_kt": 5.3,
-    "gust_kt": 10.3,
+    "wind_kt": 16.1,
+    "gust_kt": 24.3,
     "wind_dir": 220
+   },
+   {
+    "time": "2026-12-31T13:00:00-08:00",
+    "wave_ft": 9.055,
+    "wave_period_s": 12.5,
+    "wave_dir": 273,
+    "swell_ft": 9.055,
+    "swell_period_s": 10.45,
+    "swell_dir": 273,
+    "wind_kt": 13.8,
+    "gust_kt": 21.6,
+    "wind_dir": 204
+   },
+   {
+    "time": "2026-12-31T14:00:00-08:00",
+    "wave_ft": 9.055,
+    "wave_period_s": 12.6,
+    "wave_dir": 273,
+    "swell_ft": 9.055,
+    "swell_period_s": 10.55,
+    "swell_dir": 273,
+    "wind_kt": 7.2,
+    "gust_kt": 24.3,
+    "wind_dir": 209
+   },
+   {
+    "time": "2026-12-31T15:00:00-08:00",
+    "wave_ft": 9.121,
+    "wave_period_s": 12.7,
+    "wave_dir": 274,
+    "swell_ft": 9.121,
+    "swell_period_s": 10.65,
+    "swell_dir": 274,
+    "wind_kt": 8.4,
+    "gust_kt": 16.7,
+    "wind_dir": 278
    }
   ],
   "warnings": []
@@ -341,86 +386,74 @@
  "mop": {
   "site": "B0382",
   "nowcast": {
-   "time": "2026-12-30T10:00:00-08:00",
-   "hs_ft": 1.3,
+   "time": "2026-12-30T15:00:00-08:00",
+   "hs_ft": 1.2,
    "tp_s": 14.285714,
-   "dp_deg": 192.60658
+   "dp_deg": 192.35829
   },
   "forecast": [
    {
-    "time": "2026-12-30T13:00:00-08:00",
-    "hs_ft": 3.6,
-    "tp_s": 7.692308,
-    "dp_deg": 203.05113
-   },
-   {
-    "time": "2026-12-30T16:00:00-08:00",
-    "hs_ft": 3.6,
-    "tp_s": 7.692308,
-    "dp_deg": 202.44205
-   },
-   {
     "time": "2026-12-30T19:00:00-08:00",
-    "hs_ft": 3.5,
+    "hs_ft": 3.6,
     "tp_s": 7.692308,
-    "dp_deg": 202.74414
+    "dp_deg": 202.23418
    },
    {
     "time": "2026-12-30T22:00:00-08:00",
-    "hs_ft": 3.1,
+    "hs_ft": 3.3,
     "tp_s": 7.692308,
-    "dp_deg": 203.0142
+    "dp_deg": 202.78
    },
    {
     "time": "2026-12-31T01:00:00-08:00",
     "hs_ft": 2.8,
     "tp_s": 7.692308,
-    "dp_deg": 203.06148
+    "dp_deg": 203.02663
    },
    {
     "time": "2026-12-31T04:00:00-08:00",
     "hs_ft": 2.6,
     "tp_s": 18.181818,
-    "dp_deg": 189.74518
+    "dp_deg": 189.73402
    },
    {
     "time": "2026-12-31T07:00:00-08:00",
-    "hs_ft": 2.4,
+    "hs_ft": 2.5,
     "tp_s": 18.181818,
-    "dp_deg": 189.75089
+    "dp_deg": 189.7421
    },
    {
     "time": "2026-12-31T10:00:00-08:00",
     "hs_ft": 2.4,
     "tp_s": 18.181818,
-    "dp_deg": 189.63025
+    "dp_deg": 189.62442
    },
    {
     "time": "2026-12-31T13:00:00-08:00",
-    "hs_ft": 2.5,
+    "hs_ft": 2.4,
     "tp_s": 14.285714,
-    "dp_deg": 192.86795
+    "dp_deg": 192.882
    },
    {
     "time": "2026-12-31T16:00:00-08:00",
     "hs_ft": 2.4,
     "tp_s": 16.666668,
-    "dp_deg": 190.68816
+    "dp_deg": 190.69685
+   },
+   {
+    "time": "2026-12-31T19:00:00-08:00",
+    "hs_ft": 2.3,
+    "tp_s": 16.666668,
+    "dp_deg": 190.64662
+   },
+   {
+    "time": "2026-12-31T22:00:00-08:00",
+    "hs_ft": 2.2,
+    "tp_s": 16.666668,
+    "dp_deg": 190.55511
    }
   ],
   "ecmwf": [
-   {
-    "time": "2026-12-30T13:00:00-08:00",
-    "hs_ft": 4.7,
-    "tp_s": 6.6666665,
-    "dp_deg": 198.81949
-   },
-   {
-    "time": "2026-12-30T16:00:00-08:00",
-    "hs_ft": 4.9,
-    "tp_s": 7.142857,
-    "dp_deg": 198.6458
-   },
    {
     "time": "2026-12-30T19:00:00-08:00",
     "hs_ft": 4.5,
@@ -468,6 +501,18 @@
     "hs_ft": 3.6,
     "tp_s": 15.384616,
     "dp_deg": 192.07365
+   },
+   {
+    "time": "2026-12-31T19:00:00-08:00",
+    "hs_ft": 3.4,
+    "tp_s": 14.285714,
+    "dp_deg": 193.20132
+   },
+   {
+    "time": "2026-12-31T22:00:00-08:00",
+    "hs_ft": 3.2,
+    "tp_s": 14.285714,
+    "dp_deg": 193.15913
    }
   ],
   "warnings": []
